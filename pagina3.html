@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkyTravel - Registro Completado</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #dce6f7;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: rgb(80, 129, 255);
+            color: white;
+            padding: 15px;
+            margin: 0;
+        }
+
+        .box {
+            background-color: white;
+            width: 90%;
+            max-width: 350px;
+            margin: 30px auto;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        span {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Registro Guardado</h1>
+
+    <div class="box">
+        <h2>Tu información registrada</h2>
+
+        <p>Nombre: <span id="nombre"></span></p>
+        <p>Cantidad de personas: <span id="personas"></span></p>
+        <p>Precio: <span id="precio"></span></p>
+        <p>Destino: <span id="lugar"></span></p>
+        <p>Hora del registro: <span id="hora"></span></p>
+    </div>
+
+    <script>
+        // Leer los datos enviados desde pagina2.html
+        const params = new URLSearchParams(window.location.search);
+
+        document.getElementById("nombre").textContent = params.get("nombre");
+        document.getElementById("personas").textContent = params.get("personas");
+        document.getElementById("precio").textContent = "Q " + params.get("precio");
+        document.getElementById("lugar").textContent = params.get("lugar");
+
+        // Hora actual
+        const ahora = new Date();
+        document.getElementById("hora").textContent = ahora.toLocaleTimeString();
+    </script>
+
+</body>
+</html>

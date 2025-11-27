@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkyTravel - Inicio</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #dce6f7;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: rgb(80, 129, 255);
+            color: white;
+            padding: 15px;
+            margin: 0;
+        }
+
+        h3 {
+            margin-top: 15px;
+            color: black;
+        }
+
+        p {
+            width: 85%;
+            margin: auto;
+        }
+
+        hr {
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        form {
+            background-color: white;
+            width: 30%;
+            margin: auto;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        input {
+            width: 95%;
+            padding: 6px;
+            margin-top: 5px;
+            border: 1px solid rgb(0, 0, 0);
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 15px 20px;
+            background-color: rgb(80, 129, 255);
+            color: white;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>SkyTravel</h1>
+
+    <h3>Tu próxima aventura empieza aquí</h3>
+
+    <p>
+        Bienvenido a SkyTravel, una plataforma donde podrás registrar tus viajes 
+        y guardar tu información.
+    </p>
+
+    <p>
+        Primero crea tu cuenta llenando el formulario de abajo.
+    </p>
+
+    <hr>
+
+    <h2>Crear cuenta</h2>
+
+    <div>
+        <form action="pagina2.html" method="get">
+
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre"><br><br>
+
+            <label>Correo (Gmail):</label><br>
+            <input type="email" name="correo"><br><br>
+
+            <label>Contraseña:</label><br>
+            <input type="password" name="contraseña"><br><br>
+
+            <label>Número de Teléfono:</label><br>
+            <input type="tel" name="telefono"><br><br>
+
+            <button type="submit">Registrar</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
